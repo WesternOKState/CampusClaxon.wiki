@@ -2,4 +2,5 @@
 
 ## Requirements
 - Python 3.4+
-- mySQL
+- Python Modules - see [requirements.txt](CampusClaxon/requirements.txt)
+
