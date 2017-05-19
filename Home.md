@@ -7,7 +7,19 @@
 - mySQL
 
 ## Instructions
-- Install Apache/Nginx, mySQL, Python 3.4+ in way required by your operating system.
-- Install Python Requirements ():
+- Install Apache/Nginx, mySQL, Python 3.4+, git in way required by your operating system.
+- Install virtual enviromnent (recommended)
+> virtualenv /path/CampusClaxon
+> git clone https://github.com/WesternOKState/CampusClaxon.git
+- Install Python Requirements to your virtual environment(from program directory):
 > pip install -r requirements.txt
+- Sign up for AWS account and get your AWS Key and and AWS Secret
+- create database campusclaxon and assign all privileges to CCUser@localhost, assign password.
+> grant all on campusclaxon.* to 'CCUser'@'localhost' identified by 'xxxxxxxxxxxxx';
 
+> flush privileges;
+
+> exit;
+
+- cp /programpath/CampusClaxon/settings-ex.py to /programpath/CampusClaxon/settings.py and edit.
+- Run server according to OS instructions.
