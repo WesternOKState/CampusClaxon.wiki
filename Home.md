@@ -24,4 +24,4 @@
 - cp /programpath/CampusClaxon/settings-ex.py to /programpath/CampusClaxon/settings.py and edit.
 - Run server according to OS instructions.
 - Click on settings
-- Paste AWSKey and AWS Secret into boxs.
+- Paste AWSKey and AWS Secret into boxes.
