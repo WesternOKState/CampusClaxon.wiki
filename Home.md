@@ -22,6 +22,10 @@
 > #>exit;
 
 - cp /programpath/CampusClaxon/settings-ex.py to /programpath/CampusClaxon/settings.py and edit.
+- If using LTI uncomment and complete LTI section
+- ./manage.py makemigrations
+- ./manage.py migrate
+- ./manage.py createsuperuser
 - Run server according to OS instructions.
 - Click on settings
 - Paste AWSKey and AWS Secret into boxes.
